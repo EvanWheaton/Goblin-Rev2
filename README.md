@@ -96,10 +96,9 @@ Cross-compiling and flashing for the ESP32-C5 and STM32WB55 may not run natively
 
 - [ ] Finalize the block diagram and component selection
 - [ ] Verify datasheet pinouts, voltages, and interfaces
-- [ ] S
-- [ ] chematic and PCB (v0.1)
+- [ ] Schematic and PCB (v0.1)
 - [ ] Bring-up: power, MCUs, display, buttons
-- [ ] Drivers: CC1101, E07, microSD, GPS
+- [ ] Drivers: CC1101, E07-433, microSD, GPS
 - [ ] Drivers: RFID/NFC and IR
 - [ ] Wi-Fi and BLE tooling
 - [ ] Capture format and decoders
