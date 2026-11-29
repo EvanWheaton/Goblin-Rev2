@@ -72,7 +72,7 @@ rustc --version && cargo --version && python --version && git --version
 
 ```bash
 cd ~
-git clone [https://github.com/](https://github.com/)<your-username>/signal-goblin.git
+git clone [https://github.com/](https://github.com/)<evanwheaton>/signal-goblin.git
 cd ~/signal-goblin
 cargo build --workspace
 cargo test --workspace
